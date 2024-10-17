@@ -1,10 +1,13 @@
-Welcome to the yamo wiki!
+# Welcome to the YAMO wiki!
+**Y**et **A**nother **MO**ney management system for partners that love each other.
 
-This is a system to manage the budget as partners that love very much each other <3 
 
-STACK
-
-- Node.js
-- Vue.js
+## STACK
+YAMO is made with:
+- Vite
+- Express
+- NodeJS
+- Vue3
+- Love
 
 
